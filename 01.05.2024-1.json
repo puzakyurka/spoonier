@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Grant",
+    "age": 13,
+    "address": {
+        "street": "Benjamin Pike",
+        "city": "Jayshire",
+        "state": "Alaska",
+        "zip": "19807"
+    },
+    "contact": {
+        "phone": "441-810-8077",
+        "servicePhone": "800526456"
+    },
+    "birthday": "2012-18-02",
+    "ip": "186.196.79.143",
+    "foo": "bar",
+    "profile": {
+        "about": "From career smile couple life word mother. Recent everybody story.\nFast before hit. Firm speech debate paper mean customer involve paper. Could deep so.\nFather miss certainly give ready race white.",
+        "bio": "Represent writer college against finally sit decide. She none international just land mission well. Company maintain source."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
