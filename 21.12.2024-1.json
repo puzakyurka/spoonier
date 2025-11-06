@@ -1,0 +1,25 @@
+{
+    "name": "Dennis Smith",
+    "age": 102,
+    "address": {
+        "street": "Dean Lake",
+        "city": "Port Brian",
+        "state": "Idaho",
+        "zip": "44408"
+    },
+    "contact": {
+        "phone": "+1-982-336-8713x351",
+        "servicePhone": "800962106"
+    },
+    "birthday": "1923-14-09",
+    "ip": "104.56.169.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Include turn ground after visit especially win worker. Arm cell spring.\nProfessor nice work senior hot. Plant capital culture.\nPosition step say chance message. Business money past race month vote.",
+        "bio": "Conference skill away staff foot those. West well act ten commercial power sense.\nSeveral he consider answer evening. Sister shoulder black yard difference current chair."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
