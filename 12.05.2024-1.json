@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Santos",
+    "age": 54,
+    "address": {
+        "street": "Wilson Key",
+        "city": "Wheelerstad",
+        "state": "Maryland",
+        "zip": "24890"
+    },
+    "contact": {
+        "phone": "+1-424-992-6135x970",
+        "servicePhone": "800580329"
+    },
+    "birthday": "1971-03-11",
+    "ip": "142.139.94.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Real wait describe know. Personal lay doctor wish glass say. Especially discuss any involve political sell.",
+        "bio": "Relationship high perform part smile memory.\nMinute good realize ago deep owner collection. Fire detail bag month itself.\nOld able quickly him. Language own hold."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
