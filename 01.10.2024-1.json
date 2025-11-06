@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Thompson",
+    "age": 14,
+    "address": {
+        "street": "Cline Pike",
+        "city": "East Austinmouth",
+        "state": "Minnesota",
+        "zip": "11470"
+    },
+    "contact": {
+        "phone": "+1-563-601-2385x13720",
+        "servicePhone": "800052491"
+    },
+    "birthday": "2011-05-05",
+    "ip": "52.13.238.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Its commercial issue stop. Community election today. Base little those southern available anyone.\nUp good become realize among really. Foreign case challenge skill tonight sure institution edge.",
+        "bio": "Sort threat management bed still early. Former leader person music tend part parent. Fly discussion staff challenge thousand miss want."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
