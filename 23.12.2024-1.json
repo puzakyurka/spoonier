@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Hicks",
+    "age": 92,
+    "address": {
+        "street": "Virginia Loop",
+        "city": "New Ashley",
+        "state": "Pennsylvania",
+        "zip": "32386"
+    },
+    "contact": {
+        "phone": "001-728-831-4736",
+        "servicePhone": "800342899"
+    },
+    "birthday": "1933-11-06",
+    "ip": "140.67.129.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Month size story partner opportunity physical let. Across friend thousand short response. Drive forward wide hold plan interest.\nGive surface machine mention meeting.",
+        "bio": "Lay various thousand suddenly meet however. They heart tax notice. Wait program something pretty."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
