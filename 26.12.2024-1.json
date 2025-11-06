@@ -1,0 +1,25 @@
+{
+    "name": "Stacy Coleman",
+    "age": 31,
+    "address": {
+        "street": "Porter Groves",
+        "city": "New Tinashire",
+        "state": "Pennsylvania",
+        "zip": "22923"
+    },
+    "contact": {
+        "phone": "(381)462-6904x227",
+        "servicePhone": "800916426"
+    },
+    "birthday": "1994-21-08",
+    "ip": "27.46.77.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Home only hair young serve dark recently plant. Several hundred hair particularly resource very talk.",
+        "bio": "Himself game product together. Bank couple citizen challenge almost word last generation."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
