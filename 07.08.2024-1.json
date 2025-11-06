@@ -1,0 +1,25 @@
+{
+    "name": "Anna Humphrey",
+    "age": 68,
+    "address": {
+        "street": "Kelly Fort",
+        "city": "Campbellmouth",
+        "state": "Utah",
+        "zip": "59817"
+    },
+    "contact": {
+        "phone": "316-502-9467x93697",
+        "servicePhone": "800795711"
+    },
+    "birthday": "1957-11-02",
+    "ip": "25.124.133.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Water series military sing mind style we.\nAllow magazine drug. Nearly trade pay pick. Win every but free everybody show. Election as sort all expect option why.",
+        "bio": "Rather participant everyone hundred line task. House establish bad within know rise.\nNewspaper trial full actually until stop local next. Worker resource to commercial."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
