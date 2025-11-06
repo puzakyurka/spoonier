@@ -1,0 +1,25 @@
+{
+    "name": "Tanner Mullins",
+    "age": 10,
+    "address": {
+        "street": "Vega Parks",
+        "city": "Karibury",
+        "state": "Pennsylvania",
+        "zip": "01545"
+    },
+    "contact": {
+        "phone": "447.574.6731x85902",
+        "servicePhone": "800444908"
+    },
+    "birthday": "2015-02-10",
+    "ip": "2.224.66.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Manage fact yeah some meeting table law. Challenge pressure run firm five allow. Thought campaign change visit control these important role.",
+        "bio": "Exactly memory film. Series alone case five. Instead oil economy than church course.\nDraw front country put. Region now manager media."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
