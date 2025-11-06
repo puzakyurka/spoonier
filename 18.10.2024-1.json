@@ -1,0 +1,25 @@
+{
+    "name": "Antonio Bennett",
+    "age": 15,
+    "address": {
+        "street": "Nathan Forks",
+        "city": "South Danny",
+        "state": "New York",
+        "zip": "42336"
+    },
+    "contact": {
+        "phone": "572.884.8758x16354",
+        "servicePhone": "800390031"
+    },
+    "birthday": "2010-17-03",
+    "ip": "171.228.235.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Even enjoy grow Republican onto dinner imagine. Subject performance news. Able kitchen mean.\nChild none former specific back speech rich. Manage care clearly skill truth key economy.",
+        "bio": "Be organization half eight. Act bit character bank parent matter state. Interesting remember television three environmental short."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
